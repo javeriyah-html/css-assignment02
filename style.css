@@ -1,0 +1,603 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: sans-serif;
+}
+
+.container{
+    min-height: 100vh;
+     width: 1343px; 
+    /* display: flex; */
+    background-size: cover;
+    position: absolute;
+    background-image: url(https://images.lifestyleasia.com/wp-content/uploads/sites/7/2023/02/22002059/best-nude-eyeshadow-palettes-1600x900.png)
+}
+
+.apal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(209, 6, 84);
+    border: 2px solid white;
+    margin-top: 10vh;
+    margin-left: 80vh;
+    border-radius: 50px;
+    display: inline-block;
+    z-index: 1;
+}
+
+.bpal{
+   width: 90px;
+    height: 90px;
+    background-color:  rgb(204, 42, 109);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+}
+
+.cpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(240, 39, 123);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 3; 
+}
+
+.dpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(238, 79, 145);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.epal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(167, 94, 124);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.fpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(194, 99, 140);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.gpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(243, 138, 182);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.hpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(228, 138, 176);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.ipal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(247, 163, 198);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.head{
+    position: absolute;
+    right: 40%;
+    bottom: 730px;
+    color: rgb(163, 8, 67);
+}
+
+.jpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(77, 4, 77);
+    border: 2px solid white;
+    margin-top: 10vh;
+    margin-left: 80vh;
+    border-radius: 50px;
+    display: inline-block;
+    z-index: 1;
+}
+
+.kpal{
+   width: 90px;
+    height: 90px;
+    background-color: rgb(119, 6, 119);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+}
+
+.lpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(173, 8, 173);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 3; 
+}
+
+.mpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(228, 15, 228);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.npal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(235, 105, 235);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.opal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(179, 105, 179);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.ppal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(126, 87, 126);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.qpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(233, 182, 233);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.rpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(241, 169, 241);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.spal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(5, 5, 61);
+    border: 2px solid white;
+    margin-top: 10vh;
+    margin-left: 80vh;
+    border-radius: 50px;
+    display: inline-block;
+    z-index: 1;
+}
+
+.tpal{
+   width: 90px;
+    height: 90px;
+    background-color: rgb(6, 6, 87);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+}
+
+.upal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(14, 14, 122);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 3; 
+}
+
+.vpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(31, 31, 167);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.wpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(47, 47, 201);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.xpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(66, 66, 243);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.ypal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(103, 103, 241);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.zpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(144, 144, 240);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.aapal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(188, 188, 241);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.bbpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(104, 2, 2);
+    border: 2px solid white;
+    margin-top: 10vh;
+    margin-left: 80vh;
+    border-radius: 50px;
+    display: inline-block;
+    z-index: 1;
+}
+
+.ccpal{
+   width: 90px;
+    height: 90px;
+    background-color: rgb(116, 20, 20);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+}
+
+.ddpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(155, 16, 16);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 3; 
+}
+
+.eepal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(202, 17, 17);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.ffpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(235, 49, 49);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.ggpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(240, 80, 80);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.hhpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(199, 69, 69);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.iipal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(218, 110, 110);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.jjpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(236, 155, 155);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.kkpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(6, 58, 58);
+    border: 2px solid white;
+    margin-top: 10vh;
+    margin-left: 80vh;
+    border-radius: 50px;
+    display: inline-block;
+    z-index: 1;
+}
+
+.llpal{
+   width: 90px;
+    height: 90px;
+    background-color: rgb(7, 97, 97);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+}
+
+.mmpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(28, 139, 139);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 3; 
+}
+
+.nnpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(33, 182, 182);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.oopal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(32, 233, 233);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.pppal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(32, 233, 233);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.qqpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(117, 196, 196);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.rrpal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(127, 165, 165);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+
+.sspal{
+    width: 90px;
+    height: 90px;
+    background-color: rgb(210, 243, 243);
+    border: 2px solid white;
+    margin-top: -10vh;
+    margin-left: -6vh;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
